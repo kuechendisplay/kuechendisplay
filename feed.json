@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:03:29.663Z",
+  "updated": "2026-11-28T21:04:00.071Z",
   "days": {
     "2026-11-28": {
       "dish": {
@@ -21,8 +21,8 @@
       },
       "bake": {
         "name": "Amerikaner",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Amerikaner",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/amerikaner-mit-zuckerguss-schnell-und-lecker",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-10/amerikaner_51225.jpg?h=4521fff0&itok=5Mw_Ekg3"
       }
     }
   },

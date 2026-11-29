@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:33:56.764Z",
+  "updated": "2026-11-29T13:22:41.729Z",
   "days": {
     "2026-11-29": {
       "dish": {
@@ -21,8 +21,8 @@
       },
       "bake": {
         "name": "Streuselkuchen",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Streuselkuchen",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/streuselkuchen-omas-klassiker-rezept",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2025-10/2020_Streuselkuchen_Aufmacher.jpg?h=ff0e8cdc&itok=w-A1UKae"
       }
     }
   },

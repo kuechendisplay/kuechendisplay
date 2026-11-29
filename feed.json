@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:22:41.729Z",
+  "updated": "2026-11-29T15:01:38.217Z",
   "days": {
     "2026-11-29": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "KS96KCiTYsE",
-    "title": "1 STUNDE „PEINLICHE MISSVERSTÄNDNISSE“ BEI FIRST DATES! 💔",
-    "url": "https://www.youtube.com/watch?v=KS96KCiTYsE",
-    "image": "https://i.ytimg.com/vi/KS96KCiTYsE/mqdefault.jpg",
-    "published": "2026-11-28T13:00:33+00:00"
+    "id": "4_2EhvkRdBw",
+    "title": "1 STUNDE „JUNGE LEGENDEN“ BEI FIRST DATES! 💔",
+    "url": "https://www.youtube.com/watch?v=4_2EhvkRdBw",
+    "image": "https://i.ytimg.com/vi/4_2EhvkRdBw/mqdefault.jpg",
+    "published": "2026-11-29T14:15:27+00:00"
   },
   "videos": [
+    {
+      "id": "4_2EhvkRdBw",
+      "title": "1 STUNDE „JUNGE LEGENDEN“ BEI FIRST DATES! 💔",
+      "url": "https://www.youtube.com/watch?v=4_2EhvkRdBw",
+      "image": "https://i.ytimg.com/vi/4_2EhvkRdBw/mqdefault.jpg",
+      "published": "2026-11-29T14:15:27+00:00"
+    },
     {
       "id": "KS96KCiTYsE",
       "title": "1 STUNDE „PEINLICHE MISSVERSTÄNDNISSE“ BEI FIRST DATES! 💔",

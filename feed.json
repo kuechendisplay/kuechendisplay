@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:03:44.206Z",
+  "updated": "2026-11-30T09:44:35.691Z",
   "days": {
     "2026-11-30": {
       "dish": {
@@ -21,8 +21,8 @@
       },
       "bake": {
         "name": "Lebkuchen",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Lebkuchen",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/weiche-lebkuchen-so-werden-sie-besonders-saftig",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2022-12/weiche_lebkuchen_1.jpeg?h=4521fff0&itok=EPDKOV2Z"
       }
     }
   },

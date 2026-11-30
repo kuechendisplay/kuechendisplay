@@ -1,18 +1,6 @@
 {
-  "updated": "2026-11-30T15:26:31.394Z",
+  "updated": "2026-11-30T23:26:33.396Z",
   "days": {
-    "2026-11-30": {
-      "dish": {
-        "name": "Pasta e Fagioli",
-        "url": "https://www.chefkoch.de/rezepte/4441421785751274/Pasta-e-fagioli.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/4441421785751274/bilder/1630299/crop-960x540/pasta-e-fagioli.jpg"
-      },
-      "bake": {
-        "name": "Streuselkuchen",
-        "url": "https://www.einfachbacken.de/rezepte/streuselkuchen-omas-klassiker-rezept",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2025-10/2020_Streuselkuchen_Aufmacher.jpg?h=ff0e8cdc&itok=w-A1UKae"
-      }
-    },
     "2026-12-01": {
       "dish": {
         "name": "Wiener Schnitzel",
@@ -23,6 +11,18 @@
         "name": "Lebkuchen",
         "url": "https://www.einfachbacken.de/rezepte/weiche-lebkuchen-so-werden-sie-besonders-saftig",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2022-12/weiche_lebkuchen_1.jpeg?h=4521fff0&itok=EPDKOV2Z"
+      }
+    },
+    "2026-12-02": {
+      "dish": {
+        "name": "Hackbraten",
+        "url": "https://www.chefkoch.de/rezepte/1170311223132029/Hackbraten-supersaftig.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/1170311223132029/bilder/1617140/crop-960x540/hackbraten-supersaftig.jpg"
+      },
+      "bake": {
+        "name": "Amerikaner",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Amerikaner",
+        "image": null
       }
     }
   },

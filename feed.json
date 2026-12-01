@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-01T20:23:59.855Z",
+  "updated": "2026-12-01T23:57:35.776Z",
   "days": {
-    "2026-12-01": {
-      "dish": {
-        "name": "Wiener Schnitzel",
-        "url": "https://www.chefkoch.de/rs/s0/Wiener%20Schnitzel/Rezepte.html",
-        "image": null
-      },
-      "bake": {
-        "name": "Lebkuchen",
-        "url": "https://www.einfachbacken.de/rezepte/weiche-lebkuchen-so-werden-sie-besonders-saftig",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2022-12/weiche_lebkuchen_1.jpeg?h=4521fff0&itok=EPDKOV2Z"
-      }
-    },
     "2026-12-02": {
       "dish": {
         "name": "Hackbraten",
@@ -22,6 +10,18 @@
       "bake": {
         "name": "Amerikaner",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Amerikaner",
+        "image": null
+      }
+    },
+    "2026-12-03": {
+      "dish": {
+        "name": "Bibimbap",
+        "url": "https://www.chefkoch.de/rs/s0/Bibimbap/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Bananenbrot",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Bananenbrot",
         "image": null
       }
     }

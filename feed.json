@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:26:33.396Z",
+  "updated": "2026-12-01T16:20:44.024Z",
   "days": {
     "2026-12-01": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "2jl_CZv9JJM",
-    "title": "ES HERRSCHT EINE PASSIV- AGGRESSIVE STIMMUNG!😳 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=2jl_CZv9JJM",
-    "image": "https://i.ytimg.com/vi/2jl_CZv9JJM/mqdefault.jpg",
-    "published": "2026-11-30T14:53:11+00:00"
+    "id": "s6hPRIkCMZM",
+    "title": "KNEIPEN  MAGIER VERSUCHT SIE UM DEN FINGER ZU WICKELN! 🤔 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=s6hPRIkCMZM",
+    "image": "https://i.ytimg.com/vi/s6hPRIkCMZM/mqdefault.jpg",
+    "published": "2026-12-01T13:00:07+00:00"
   },
   "videos": [
+    {
+      "id": "s6hPRIkCMZM",
+      "title": "KNEIPEN  MAGIER VERSUCHT SIE UM DEN FINGER ZU WICKELN! 🤔 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=s6hPRIkCMZM",
+      "image": "https://i.ytimg.com/vi/s6hPRIkCMZM/mqdefault.jpg",
+      "published": "2026-12-01T13:00:07+00:00"
+    },
     {
       "id": "2jl_CZv9JJM",
       "title": "ES HERRSCHT EINE PASSIV- AGGRESSIVE STIMMUNG!😳 First Dates 💔",
@@ -61,13 +68,6 @@
       "url": "https://www.youtube.com/watch?v=eZjHf2GOrqs",
       "image": "https://i.ytimg.com/vi/eZjHf2GOrqs/mqdefault.jpg",
       "published": "2026-11-27T13:00:26+00:00"
-    },
-    {
-      "id": "gZ_SXpeFVVg",
-      "title": "ER WILL UNBEDINGT KRASS BEI IHR ANKOMMEN! 😬 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=gZ_SXpeFVVg",
-      "image": "https://i.ytimg.com/vi/gZ_SXpeFVVg/mqdefault.jpg",
-      "published": "2026-11-26T13:00:24+00:00"
     }
   ]
 }

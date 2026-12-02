@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:57:35.776Z",
+  "updated": "2026-12-02T02:35:49.608Z",
   "days": {
     "2026-12-02": {
       "dish": {
@@ -21,8 +21,8 @@
       },
       "bake": {
         "name": "Bananenbrot",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Bananenbrot",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/bananenbrot",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-04/bananenbrot.jpg?h=7d326bee&itok=JpNJq-KZ"
       }
     }
   },

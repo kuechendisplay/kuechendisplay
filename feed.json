@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:35:49.608Z",
+  "updated": "2026-12-02T10:48:09.131Z",
   "days": {
     "2026-12-02": {
       "dish": {
@@ -9,15 +9,15 @@
       },
       "bake": {
         "name": "Amerikaner",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Amerikaner",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/amerikaner-mit-zuckerguss-schnell-und-lecker",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-10/amerikaner_51225.jpg?h=4521fff0&itok=5Mw_Ekg3"
       }
     },
     "2026-12-03": {
       "dish": {
         "name": "Bibimbap",
-        "url": "https://www.chefkoch.de/rs/s0/Bibimbap/Rezepte.html",
-        "image": null
+        "url": "https://www.chefkoch.de/rezepte/2159711346766390/Bibimbap.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/2159711346766390/bilder/1537487/crop-960x540/bibimbap.jpg"
       },
       "bake": {
         "name": "Bananenbrot",

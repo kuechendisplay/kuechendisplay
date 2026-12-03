@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:13:08.373Z",
+  "updated": "2026-12-03T14:40:50.103Z",
   "days": {
     "2026-12-03": {
       "dish": {
@@ -16,8 +16,8 @@
     "2026-12-04": {
       "dish": {
         "name": "Lasagne",
-        "url": "https://www.chefkoch.de/rs/s0/Lasagne/Rezepte.html",
-        "image": null
+        "url": "https://www.chefkoch.de/rezepte/745721177147257/Lasagne.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/745721177147257/bilder/1631500/crop-960x540/lasagne.jpg"
       },
       "bake": {
         "name": "Apfelstrudel",
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "phUPnN2vW6w",
-    "title": "PROFI - FUSSBALLER BEI FIRST DATES! 😳 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=phUPnN2vW6w",
-    "image": "https://i.ytimg.com/vi/phUPnN2vW6w/mqdefault.jpg",
-    "published": "2026-12-02T13:00:12+00:00"
+    "id": "OrcrSYydPfo",
+    "title": "ZOE & MORITZ AUF EINEM DOPPELDATE! 🤔 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=OrcrSYydPfo",
+    "image": "https://i.ytimg.com/vi/OrcrSYydPfo/mqdefault.jpg",
+    "published": "2026-12-03T13:00:08+00:00"
   },
   "videos": [
+    {
+      "id": "OrcrSYydPfo",
+      "title": "ZOE & MORITZ AUF EINEM DOPPELDATE! 🤔 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=OrcrSYydPfo",
+      "image": "https://i.ytimg.com/vi/OrcrSYydPfo/mqdefault.jpg",
+      "published": "2026-12-03T13:00:08+00:00"
+    },
     {
       "id": "phUPnN2vW6w",
       "title": "PROFI - FUSSBALLER BEI FIRST DATES! 😳 First Dates 💔",

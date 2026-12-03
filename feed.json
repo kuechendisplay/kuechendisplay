@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-02T14:36:03.791Z",
+  "updated": "2026-12-03T00:13:08.373Z",
   "days": {
-    "2026-12-02": {
-      "dish": {
-        "name": "Hackbraten",
-        "url": "https://www.chefkoch.de/rezepte/1170311223132029/Hackbraten-supersaftig.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/1170311223132029/bilder/1617140/crop-960x540/hackbraten-supersaftig.jpg"
-      },
-      "bake": {
-        "name": "Amerikaner",
-        "url": "https://www.einfachbacken.de/rezepte/amerikaner-mit-zuckerguss-schnell-und-lecker",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-10/amerikaner_51225.jpg?h=4521fff0&itok=5Mw_Ekg3"
-      }
-    },
     "2026-12-03": {
       "dish": {
         "name": "Bibimbap",
@@ -23,6 +11,18 @@
         "name": "Bananenbrot",
         "url": "https://www.einfachbacken.de/rezepte/bananenbrot",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-04/bananenbrot.jpg?h=7d326bee&itok=JpNJq-KZ"
+      }
+    },
+    "2026-12-04": {
+      "dish": {
+        "name": "Lasagne",
+        "url": "https://www.chefkoch.de/rs/s0/Lasagne/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Apfelstrudel",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Apfelstrudel",
+        "image": null
       }
     }
   },

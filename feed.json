@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:01:34.953Z",
+  "updated": "2026-12-04T13:40:15.938Z",
   "days": {
     "2026-12-04": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "OrcrSYydPfo",
-    "title": "ZOE & MORITZ AUF EINEM DOPPELDATE! 🤔 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=OrcrSYydPfo",
-    "image": "https://i.ytimg.com/vi/OrcrSYydPfo/mqdefault.jpg",
-    "published": "2026-12-03T13:00:08+00:00"
+    "id": "Iq7RnlxKWgk",
+    "title": "UNGEMÜTLICHE FOTOBOX SITUATION! 😬 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=Iq7RnlxKWgk",
+    "image": "https://i.ytimg.com/vi/Iq7RnlxKWgk/mqdefault.jpg",
+    "published": "2026-12-04T13:00:32+00:00"
   },
   "videos": [
+    {
+      "id": "Iq7RnlxKWgk",
+      "title": "UNGEMÜTLICHE FOTOBOX SITUATION! 😬 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=Iq7RnlxKWgk",
+      "image": "https://i.ytimg.com/vi/Iq7RnlxKWgk/mqdefault.jpg",
+      "published": "2026-12-04T13:00:32+00:00"
+    },
     {
       "id": "OrcrSYydPfo",
       "title": "ZOE & MORITZ AUF EINEM DOPPELDATE! 🤔 First Dates 💔",
@@ -61,13 +68,6 @@
       "url": "https://www.youtube.com/watch?v=2jl_CZv9JJM",
       "image": "https://i.ytimg.com/vi/2jl_CZv9JJM/mqdefault.jpg",
       "published": "2026-11-30T14:53:11+00:00"
-    },
-    {
-      "id": "4_2EhvkRdBw",
-      "title": "1 STUNDE „JUNGE LEGENDEN“ BEI FIRST DATES! 💔",
-      "url": "https://www.youtube.com/watch?v=4_2EhvkRdBw",
-      "image": "https://i.ytimg.com/vi/4_2EhvkRdBw/mqdefault.jpg",
-      "published": "2026-11-29T14:15:27+00:00"
     }
   ]
 }

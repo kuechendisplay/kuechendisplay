@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-04T17:20:41.523Z",
+  "updated": "2026-12-04T23:13:22.203Z",
   "days": {
-    "2026-12-04": {
-      "dish": {
-        "name": "Lasagne",
-        "url": "https://www.chefkoch.de/rezepte/745721177147257/Lasagne.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/745721177147257/bilder/1631500/crop-960x540/lasagne.jpg"
-      },
-      "bake": {
-        "name": "Apfelstrudel",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Apfelstrudel",
-        "image": null
-      }
-    },
     "2026-12-05": {
       "dish": {
         "name": "Ofenkartoffel mit Kräuterquark",
@@ -21,7 +9,19 @@
       },
       "bake": {
         "name": "Zimtsterne",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Zimtsterne",
+        "url": "https://www.einfachbacken.de/rezepte/zimtsterne-klassisches-rezept",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-10/zimtsterne_1_heller.jpg?h=2581597b&itok=DZgtDyxH"
+      }
+    },
+    "2026-12-06": {
+      "dish": {
+        "name": "Bauernfrühstück",
+        "url": "https://www.chefkoch.de/rezepte/1153001221552983/Bauernfruehstueck-mal-anders.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/1153001221552983/bilder/1490722/crop-960x540/bauernfruehstueck-mal-anders.jpg"
+      },
+      "bake": {
+        "name": "Waffeln",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Waffeln",
         "image": null
       }
     }

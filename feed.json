@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-03T18:15:16.467Z",
+  "updated": "2026-12-04T00:01:34.953Z",
   "days": {
-    "2026-12-03": {
-      "dish": {
-        "name": "Bibimbap",
-        "url": "https://www.chefkoch.de/rezepte/2159711346766390/Bibimbap.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/2159711346766390/bilder/1537487/crop-960x540/bibimbap.jpg"
-      },
-      "bake": {
-        "name": "Bananenbrot",
-        "url": "https://www.einfachbacken.de/rezepte/bananenbrot",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-04/bananenbrot.jpg?h=7d326bee&itok=JpNJq-KZ"
-      }
-    },
     "2026-12-04": {
       "dish": {
         "name": "Lasagne",
@@ -22,6 +10,18 @@
       "bake": {
         "name": "Apfelstrudel",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Apfelstrudel",
+        "image": null
+      }
+    },
+    "2026-12-05": {
+      "dish": {
+        "name": "Ofenkartoffel mit Kräuterquark",
+        "url": "https://www.chefkoch.de/rs/s0/Ofenkartoffel%20mit%20Kr%C3%A4uterquark/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Zimtsterne",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Zimtsterne",
         "image": null
       }
     }

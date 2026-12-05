@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:13:22.203Z",
+  "updated": "2026-12-05T13:26:55.983Z",
   "days": {
     "2026-12-05": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "Iq7RnlxKWgk",
-    "title": "UNGEMÜTLICHE FOTOBOX SITUATION! 😬 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=Iq7RnlxKWgk",
-    "image": "https://i.ytimg.com/vi/Iq7RnlxKWgk/mqdefault.jpg",
-    "published": "2026-12-04T13:00:32+00:00"
+    "id": "FvKnkNYtquI",
+    "title": "ER MAG KEINE 0815 - MENSCHEN! 🤔 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=FvKnkNYtquI",
+    "image": "https://i.ytimg.com/vi/FvKnkNYtquI/mqdefault.jpg",
+    "published": "2026-12-05T13:00:19+00:00"
   },
   "videos": [
+    {
+      "id": "FvKnkNYtquI",
+      "title": "ER MAG KEINE 0815 - MENSCHEN! 🤔 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=FvKnkNYtquI",
+      "image": "https://i.ytimg.com/vi/FvKnkNYtquI/mqdefault.jpg",
+      "published": "2026-12-05T13:00:19+00:00"
+    },
     {
       "id": "Iq7RnlxKWgk",
       "title": "UNGEMÜTLICHE FOTOBOX SITUATION! 😬 First Dates 💔",

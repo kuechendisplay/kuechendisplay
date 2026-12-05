@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-05T19:14:49.881Z",
+  "updated": "2026-12-05T23:01:08.584Z",
   "days": {
-    "2026-12-05": {
-      "dish": {
-        "name": "Ofenkartoffel mit Kräuterquark",
-        "url": "https://www.chefkoch.de/rs/s0/Ofenkartoffel%20mit%20Kr%C3%A4uterquark/Rezepte.html",
-        "image": null
-      },
-      "bake": {
-        "name": "Zimtsterne",
-        "url": "https://www.einfachbacken.de/rezepte/zimtsterne-klassisches-rezept",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-10/zimtsterne_1_heller.jpg?h=2581597b&itok=DZgtDyxH"
-      }
-    },
     "2026-12-06": {
       "dish": {
         "name": "Bauernfrühstück",
@@ -22,6 +10,18 @@
       "bake": {
         "name": "Waffeln",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Waffeln",
+        "image": null
+      }
+    },
+    "2026-12-07": {
+      "dish": {
+        "name": "Königsberger Klopse",
+        "url": "https://www.chefkoch.de/rs/s0/K%C3%B6nigsberger%20Klopse/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Spekulatius",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Spekulatius",
         "image": null
       }
     }

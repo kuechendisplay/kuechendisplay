@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:01:08.584Z",
+  "updated": "2026-12-06T13:21:30.597Z",
   "days": {
     "2026-12-06": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "FvKnkNYtquI",
-    "title": "ER MAG KEINE 0815 - MENSCHEN! 🤔 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=FvKnkNYtquI",
-    "image": "https://i.ytimg.com/vi/FvKnkNYtquI/mqdefault.jpg",
-    "published": "2026-12-05T13:00:19+00:00"
+    "id": "MxeecvbARtY",
+    "title": "\"FINDEST DU MICH SEXY?\" 🤔 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=MxeecvbARtY",
+    "image": "https://i.ytimg.com/vi/MxeecvbARtY/mqdefault.jpg",
+    "published": "2026-12-06T13:00:09+00:00"
   },
   "videos": [
+    {
+      "id": "MxeecvbARtY",
+      "title": "\"FINDEST DU MICH SEXY?\" 🤔 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=MxeecvbARtY",
+      "image": "https://i.ytimg.com/vi/MxeecvbARtY/mqdefault.jpg",
+      "published": "2026-12-06T13:00:09+00:00"
+    },
     {
       "id": "FvKnkNYtquI",
       "title": "ER MAG KEINE 0815 - MENSCHEN! 🤔 First Dates 💔",

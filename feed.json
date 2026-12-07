@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-07T17:21:13.978Z",
+  "updated": "2026-12-07T23:21:50.185Z",
   "days": {
-    "2026-12-07": {
-      "dish": {
-        "name": "Königsberger Klopse",
-        "url": "https://www.chefkoch.de/rs/s0/K%C3%B6nigsberger%20Klopse/Rezepte.html",
-        "image": null
-      },
-      "bake": {
-        "name": "Spekulatius",
-        "url": "https://www.einfachbacken.de/rezepte/spekulatius-einfach-selber-machen",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-09/spekulatius_44412.jpg?h=4521fff0&itok=26UCDgCH"
-      }
-    },
     "2026-12-08": {
       "dish": {
         "name": "Pad Thai",
@@ -22,6 +10,18 @@
       "bake": {
         "name": "Amerikaner",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Amerikaner",
+        "image": null
+      }
+    },
+    "2026-12-09": {
+      "dish": {
+        "name": "Dampfnudeln",
+        "url": "https://www.chefkoch.de/rs/s0/Dampfnudeln/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Russischer Zupfkuchen",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Russischer%20Zupfkuchen",
         "image": null
       }
     }

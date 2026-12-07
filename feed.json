@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:42:32.925Z",
+  "updated": "2026-12-07T15:27:42.879Z",
   "days": {
     "2026-12-07": {
       "dish": {
@@ -9,8 +9,8 @@
       },
       "bake": {
         "name": "Spekulatius",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Spekulatius",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/spekulatius-einfach-selber-machen",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-09/spekulatius_44412.jpg?h=4521fff0&itok=26UCDgCH"
       }
     },
     "2026-12-08": {

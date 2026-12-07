@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:02:14.915Z",
+  "updated": "2026-12-07T13:42:32.925Z",
   "days": {
     "2026-12-07": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "MxeecvbARtY",
-    "title": "\"FINDEST DU MICH SEXY?\" 🤔 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=MxeecvbARtY",
-    "image": "https://i.ytimg.com/vi/MxeecvbARtY/mqdefault.jpg",
-    "published": "2026-12-06T13:00:09+00:00"
+    "id": "41N7LpY0mb4",
+    "title": "ER IST UNBEEINDRUCKT VON IHR! 😬 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=41N7LpY0mb4",
+    "image": "https://i.ytimg.com/vi/41N7LpY0mb4/mqdefault.jpg",
+    "published": "2026-12-07T13:00:32+00:00"
   },
   "videos": [
+    {
+      "id": "41N7LpY0mb4",
+      "title": "ER IST UNBEEINDRUCKT VON IHR! 😬 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=41N7LpY0mb4",
+      "image": "https://i.ytimg.com/vi/41N7LpY0mb4/mqdefault.jpg",
+      "published": "2026-12-07T13:00:32+00:00"
+    },
     {
       "id": "MxeecvbARtY",
       "title": "\"FINDEST DU MICH SEXY?\" 🤔 First Dates 💔",

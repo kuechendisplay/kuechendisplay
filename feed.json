@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:21:50.185Z",
+  "updated": "2026-12-08T13:38:45.671Z",
   "days": {
     "2026-12-08": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "41N7LpY0mb4",
-    "title": "ER IST UNBEEINDRUCKT VON IHR! 😬 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=41N7LpY0mb4",
-    "image": "https://i.ytimg.com/vi/41N7LpY0mb4/mqdefault.jpg",
-    "published": "2026-12-07T13:00:32+00:00"
+    "id": "RhaFlgmFsRg",
+    "title": "HOHE ANSPRÜCHE: WARUM ZÖGERT ER BEIM BEZAHLEN? 🤔 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=RhaFlgmFsRg",
+    "image": "https://i.ytimg.com/vi/RhaFlgmFsRg/mqdefault.jpg",
+    "published": "2026-12-08T13:00:31+00:00"
   },
   "videos": [
+    {
+      "id": "RhaFlgmFsRg",
+      "title": "HOHE ANSPRÜCHE: WARUM ZÖGERT ER BEIM BEZAHLEN? 🤔 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=RhaFlgmFsRg",
+      "image": "https://i.ytimg.com/vi/RhaFlgmFsRg/mqdefault.jpg",
+      "published": "2026-12-08T13:00:31+00:00"
+    },
     {
       "id": "41N7LpY0mb4",
       "title": "ER IST UNBEEINDRUCKT VON IHR! 😬 First Dates 💔",

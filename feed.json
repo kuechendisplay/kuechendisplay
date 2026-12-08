@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-08T21:09:42.637Z",
+  "updated": "2026-12-08T23:17:45.274Z",
   "days": {
-    "2026-12-08": {
-      "dish": {
-        "name": "Pad Thai",
-        "url": "https://www.chefkoch.de/rezepte/1640721271671939/Thailaendisches-Pad-Thai.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/1640721271671939/bilder/922878/crop-960x540/thailaendisches-pad-thai.jpg"
-      },
-      "bake": {
-        "name": "Amerikaner",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Amerikaner",
-        "image": null
-      }
-    },
     "2026-12-09": {
       "dish": {
         "name": "Dampfnudeln",
@@ -21,8 +9,20 @@
       },
       "bake": {
         "name": "Russischer Zupfkuchen",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Russischer%20Zupfkuchen",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/russischer-zupfkuchen-omas-rezept",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-07/russischer_zupfkuchen-2-png-converted.jpg?h=a1e1a043&itok=_XCz6Ztb"
+      }
+    },
+    "2026-12-10": {
+      "dish": {
+        "name": "Gulasch",
+        "url": "https://www.chefkoch.de/rezepte/431091134310048/Gulasch-nach-Oma-Magda.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/431091134310048/bilder/1617138/crop-960x540/gulasch-nach-oma-magda.jpg"
+      },
+      "bake": {
+        "name": "Bienenstich",
+        "url": "https://www.einfachbacken.de/rezepte/bienenstich",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-09/bienenstich_44333.jpg?h=4521fff0&itok=qViLnCNg"
       }
     }
   },

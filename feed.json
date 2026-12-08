@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:25:08.954Z",
+  "updated": "2026-12-08T21:09:42.637Z",
   "days": {
     "2026-12-08": {
       "dish": {
@@ -16,8 +16,8 @@
     "2026-12-09": {
       "dish": {
         "name": "Dampfnudeln",
-        "url": "https://www.chefkoch.de/rs/s0/Dampfnudeln/Rezepte.html",
-        "image": null
+        "url": "https://www.chefkoch.de/rezepte/3680531554793506/Salzige-und-fluffige-Dampfnudeln-nach-Omas-Rezept.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/3680531554793506/bilder/1202544/crop-960x540/salzige-und-fluffige-dampfnudeln-nach-omas-rezept.jpg"
       },
       "bake": {
         "name": "Russischer Zupfkuchen",

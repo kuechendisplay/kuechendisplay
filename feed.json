@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-09T17:48:56.417Z",
+  "updated": "2026-12-09T23:27:15.476Z",
   "days": {
-    "2026-12-09": {
-      "dish": {
-        "name": "Dampfnudeln",
-        "url": "https://www.chefkoch.de/rezepte/3680531554793506/Salzige-und-fluffige-Dampfnudeln-nach-Omas-Rezept.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/3680531554793506/bilder/1202544/crop-960x540/salzige-und-fluffige-dampfnudeln-nach-omas-rezept.jpg"
-      },
-      "bake": {
-        "name": "Russischer Zupfkuchen",
-        "url": "https://www.einfachbacken.de/rezepte/russischer-zupfkuchen-omas-rezept",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-07/russischer_zupfkuchen-2-png-converted.jpg?h=a1e1a043&itok=_XCz6Ztb"
-      }
-    },
     "2026-12-10": {
       "dish": {
         "name": "Gulasch",
@@ -23,6 +11,18 @@
         "name": "Bienenstich",
         "url": "https://www.einfachbacken.de/rezepte/bienenstich",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-09/bienenstich_44333.jpg?h=4521fff0&itok=qViLnCNg"
+      }
+    },
+    "2026-12-11": {
+      "dish": {
+        "name": "Zwiebelrostbraten",
+        "url": "https://www.chefkoch.de/rs/s0/Zwiebelrostbraten/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Cookies",
+        "url": "https://www.einfachbacken.de/rezepte/cookies-das-beste-grundrezept",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-08/cookies_2.jpg?h=4521fff0&itok=VDdvZaXQ"
       }
     }
   },

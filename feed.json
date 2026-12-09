@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T08:12:46.350Z",
+  "updated": "2026-12-09T14:02:56.113Z",
   "days": {
     "2026-12-09": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "RhaFlgmFsRg",
-    "title": "\"WARUM ZÖGERT ER SO BEIM BEZAHLEN?\"🤔 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=RhaFlgmFsRg",
-    "image": "https://i.ytimg.com/vi/RhaFlgmFsRg/mqdefault.jpg",
-    "published": "2026-12-08T13:00:31+00:00"
+    "id": "ab097thI3lQ",
+    "title": "ER STEHT AUF SIE & HAT SICH BEWORBEN! 😬 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=ab097thI3lQ",
+    "image": "https://i.ytimg.com/vi/ab097thI3lQ/mqdefault.jpg",
+    "published": "2026-12-09T13:00:19+00:00"
   },
   "videos": [
+    {
+      "id": "ab097thI3lQ",
+      "title": "ER STEHT AUF SIE & HAT SICH BEWORBEN! 😬 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=ab097thI3lQ",
+      "image": "https://i.ytimg.com/vi/ab097thI3lQ/mqdefault.jpg",
+      "published": "2026-12-09T13:00:19+00:00"
+    },
     {
       "id": "RhaFlgmFsRg",
       "title": "\"WARUM ZÖGERT ER SO BEIM BEZAHLEN?\"🤔 First Dates 💔",

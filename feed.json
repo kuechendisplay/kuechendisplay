@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-10T19:49:37.825Z",
+  "updated": "2026-12-10T23:39:56.368Z",
   "days": {
-    "2026-12-10": {
-      "dish": {
-        "name": "Gulasch",
-        "url": "https://www.chefkoch.de/rezepte/431091134310048/Gulasch-nach-Oma-Magda.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/431091134310048/bilder/1617138/crop-960x540/gulasch-nach-oma-magda.jpg"
-      },
-      "bake": {
-        "name": "Bienenstich",
-        "url": "https://www.einfachbacken.de/rezepte/bienenstich",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-09/bienenstich_44333.jpg?h=4521fff0&itok=qViLnCNg"
-      }
-    },
     "2026-12-11": {
       "dish": {
         "name": "Zwiebelrostbraten",
@@ -23,6 +11,18 @@
         "name": "Cookies",
         "url": "https://www.einfachbacken.de/rezepte/cookies-das-beste-grundrezept",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-08/cookies_2.jpg?h=4521fff0&itok=VDdvZaXQ"
+      }
+    },
+    "2026-12-12": {
+      "dish": {
+        "name": "Hackbraten",
+        "url": "https://www.chefkoch.de/rs/s0/Hackbraten/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Linzer Torte",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Linzer%20Torte",
+        "image": null
       }
     }
   },

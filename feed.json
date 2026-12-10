@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:27:15.476Z",
+  "updated": "2026-12-10T08:25:59.222Z",
   "days": {
     "2026-12-10": {
       "dish": {
@@ -16,8 +16,8 @@
     "2026-12-11": {
       "dish": {
         "name": "Zwiebelrostbraten",
-        "url": "https://www.chefkoch.de/rs/s0/Zwiebelrostbraten/Rezepte.html",
-        "image": null
+        "url": "https://www.chefkoch.de/rezepte/675061169818836/Rostbraten-mit-knusprigen-Zwiebeln.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/675061169818836/bilder/997259/crop-960x540/rostbraten-mit-knusprigen-zwiebeln.jpg"
       },
       "bake": {
         "name": "Cookies",

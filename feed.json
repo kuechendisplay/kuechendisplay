@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:02:23.739Z",
+  "updated": "2026-12-11T13:59:36.409Z",
   "days": {
     "2026-12-11": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "UvDk_xJNQTY",
-    "title": "DAS ERSTE DATE & ER IST SCHWERHÖRIG! 😳 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=UvDk_xJNQTY",
-    "image": "https://i.ytimg.com/vi/UvDk_xJNQTY/mqdefault.jpg",
-    "published": "2026-12-10T13:00:37+00:00"
+    "id": "aneIlJccI9U",
+    "title": "DAS IST DOCH EIN PRANK, ODER? 🤔 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=aneIlJccI9U",
+    "image": "https://i.ytimg.com/vi/aneIlJccI9U/mqdefault.jpg",
+    "published": "2026-12-11T13:00:21+00:00"
   },
   "videos": [
+    {
+      "id": "aneIlJccI9U",
+      "title": "DAS IST DOCH EIN PRANK, ODER? 🤔 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=aneIlJccI9U",
+      "image": "https://i.ytimg.com/vi/aneIlJccI9U/mqdefault.jpg",
+      "published": "2026-12-11T13:00:21+00:00"
+    },
     {
       "id": "UvDk_xJNQTY",
       "title": "DAS ERSTE DATE & ER IST SCHWERHÖRIG! 😳 First Dates 💔",

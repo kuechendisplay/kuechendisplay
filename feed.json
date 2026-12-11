@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:39:56.368Z",
+  "updated": "2026-12-11T10:02:23.739Z",
   "days": {
     "2026-12-11": {
       "dish": {
@@ -16,8 +16,8 @@
     "2026-12-12": {
       "dish": {
         "name": "Hackbraten",
-        "url": "https://www.chefkoch.de/rs/s0/Hackbraten/Rezepte.html",
-        "image": null
+        "url": "https://www.chefkoch.de/rezepte/1170311223132029/Hackbraten-supersaftig.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/1170311223132029/bilder/1617140/crop-960x540/hackbraten-supersaftig.jpg"
       },
       "bake": {
         "name": "Linzer Torte",

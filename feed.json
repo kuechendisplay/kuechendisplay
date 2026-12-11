@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-11T19:45:12.485Z",
+  "updated": "2026-12-11T23:26:12.751Z",
   "days": {
-    "2026-12-11": {
-      "dish": {
-        "name": "Zwiebelrostbraten",
-        "url": "https://www.chefkoch.de/rezepte/675061169818836/Rostbraten-mit-knusprigen-Zwiebeln.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/675061169818836/bilder/997259/crop-960x540/rostbraten-mit-knusprigen-zwiebeln.jpg"
-      },
-      "bake": {
-        "name": "Cookies",
-        "url": "https://www.einfachbacken.de/rezepte/cookies-das-beste-grundrezept",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-08/cookies_2.jpg?h=4521fff0&itok=VDdvZaXQ"
-      }
-    },
     "2026-12-12": {
       "dish": {
         "name": "Hackbraten",
@@ -22,6 +10,18 @@
       "bake": {
         "name": "Linzer Torte",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Linzer%20Torte",
+        "image": null
+      }
+    },
+    "2026-12-13": {
+      "dish": {
+        "name": "Tomatensuppe",
+        "url": "https://www.chefkoch.de/rs/s0/Tomatensuppe/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Dinkelbrot",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Dinkelbrot",
         "image": null
       }
     }

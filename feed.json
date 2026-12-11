@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:59:36.409Z",
+  "updated": "2026-12-11T19:45:12.485Z",
   "days": {
     "2026-12-11": {
       "dish": {
@@ -54,13 +54,6 @@
       "url": "https://www.youtube.com/watch?v=ab097thI3lQ",
       "image": "https://i.ytimg.com/vi/ab097thI3lQ/mqdefault.jpg",
       "published": "2026-12-09T13:00:19+00:00"
-    },
-    {
-      "id": "RhaFlgmFsRg",
-      "title": "\"WARUM ZÖGERT ER SO BEIM BEZAHLEN?\"🤔 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=RhaFlgmFsRg",
-      "image": "https://i.ytimg.com/vi/RhaFlgmFsRg/mqdefault.jpg",
-      "published": "2026-12-08T13:00:31+00:00"
     }
   ]
 }

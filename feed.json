@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:26:12.751Z",
+  "updated": "2026-12-12T01:58:48.614Z",
   "days": {
     "2026-12-12": {
       "dish": {
@@ -9,20 +9,20 @@
       },
       "bake": {
         "name": "Linzer Torte",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Linzer%20Torte",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/linzer-torte-klassisch",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-12/linzer_torte_66475.jpg?h=4521fff0&itok=sdbBMJAD"
       }
     },
     "2026-12-13": {
       "dish": {
         "name": "Tomatensuppe",
-        "url": "https://www.chefkoch.de/rs/s0/Tomatensuppe/Rezepte.html",
-        "image": null
+        "url": "https://www.chefkoch.de/rezepte/1373751242290581/Frische-Tomatensuppe.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/1373751242290581/bilder/1499747/crop-960x540/frische-tomatensuppe.jpg"
       },
       "bake": {
         "name": "Dinkelbrot",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Dinkelbrot",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/dinkelvollkornbrot-selber-backen-knusprig-und-lecker",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-07/dinkelvollkornbrot-png-converted.jpg?h=a1e1a043&itok=4py7yfSc"
       }
     }
   },

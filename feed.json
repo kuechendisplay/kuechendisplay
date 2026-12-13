@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:56:58.459Z",
+  "updated": "2026-12-13T13:45:21.428Z",
   "days": {
     "2026-12-13": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "X5meYcMDGdE",
-    "title": "\"ICH HAB' SCHÖNE EIER!\" 😳 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=X5meYcMDGdE",
-    "image": "https://i.ytimg.com/vi/X5meYcMDGdE/mqdefault.jpg",
-    "published": "2026-12-12T13:00:05+00:00"
+    "id": "UGuIPLgx71s",
+    "title": "ER LÄSST SIE NICHT ZU WORT KOMMEN! 😬 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=UGuIPLgx71s",
+    "image": "https://i.ytimg.com/vi/UGuIPLgx71s/mqdefault.jpg",
+    "published": "2026-12-13T13:00:31+00:00"
   },
   "videos": [
+    {
+      "id": "UGuIPLgx71s",
+      "title": "ER LÄSST SIE NICHT ZU WORT KOMMEN! 😬 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=UGuIPLgx71s",
+      "image": "https://i.ytimg.com/vi/UGuIPLgx71s/mqdefault.jpg",
+      "published": "2026-12-13T13:00:31+00:00"
+    },
     {
       "id": "X5meYcMDGdE",
       "title": "\"ICH HAB' SCHÖNE EIER!\" 😳 First Dates 💔",

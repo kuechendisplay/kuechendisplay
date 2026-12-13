@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:02:15.063Z",
+  "updated": "2026-12-13T09:56:58.459Z",
   "days": {
     "2026-12-13": {
       "dish": {
@@ -16,8 +16,8 @@
     "2026-12-14": {
       "dish": {
         "name": "Saltimbocca",
-        "url": "https://www.chefkoch.de/rs/s0/Saltimbocca/Rezepte.html",
-        "image": null
+        "url": "https://www.chefkoch.de/rezepte/285041107090426/Saltimbocca-alla-Romana.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/285041107090426/bilder/967368/crop-960x540/saltimbocca-alla-romana.jpg"
       },
       "bake": {
         "name": "Russischer Zupfkuchen",

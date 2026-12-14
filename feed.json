@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:58:34.813Z",
+  "updated": "2026-12-14T06:11:53.064Z",
   "days": {
     "2026-12-14": {
       "dish": {
@@ -40,27 +40,6 @@
       "url": "https://www.youtube.com/watch?v=UGuIPLgx71s",
       "image": "https://i.ytimg.com/vi/UGuIPLgx71s/mqdefault.jpg",
       "published": "2026-12-13T13:00:31+00:00"
-    },
-    {
-      "id": "X5meYcMDGdE",
-      "title": "\"ICH HAB' SCHÖNE EIER!\" 😳 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=X5meYcMDGdE",
-      "image": "https://i.ytimg.com/vi/X5meYcMDGdE/mqdefault.jpg",
-      "published": "2026-12-12T13:00:05+00:00"
-    },
-    {
-      "id": "aneIlJccI9U",
-      "title": "DAS IST DOCH EIN PRANK, ODER? 🤔 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=aneIlJccI9U",
-      "image": "https://i.ytimg.com/vi/aneIlJccI9U/mqdefault.jpg",
-      "published": "2026-12-11T13:00:21+00:00"
-    },
-    {
-      "id": "UvDk_xJNQTY",
-      "title": "DAS ERSTE DATE & ER IST SCHWERHÖRIG! 😳 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=UvDk_xJNQTY",
-      "image": "https://i.ytimg.com/vi/UvDk_xJNQTY/mqdefault.jpg",
-      "published": "2026-12-10T13:00:37+00:00"
     }
   ]
 }

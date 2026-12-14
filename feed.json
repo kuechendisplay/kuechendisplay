@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:50:59.030Z",
+  "updated": "2026-12-14T14:13:14.498Z",
   "days": {
     "2026-12-14": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "UGuIPLgx71s",
-    "title": "ER LÄSST SIE NICHT SPRECHEN! 😬 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=UGuIPLgx71s",
-    "image": "https://i.ytimg.com/vi/UGuIPLgx71s/mqdefault.jpg",
-    "published": "2026-12-13T13:00:31+00:00"
+    "id": "bVwdgdC4rBQ",
+    "title": "\"ICH FIND DICH HÜBSCH & ATTRAKTIV!\" 🤔 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=bVwdgdC4rBQ",
+    "image": "https://i.ytimg.com/vi/bVwdgdC4rBQ/mqdefault.jpg",
+    "published": "2026-12-14T13:00:14+00:00"
   },
   "videos": [
+    {
+      "id": "bVwdgdC4rBQ",
+      "title": "\"ICH FIND DICH HÜBSCH & ATTRAKTIV!\" 🤔 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=bVwdgdC4rBQ",
+      "image": "https://i.ytimg.com/vi/bVwdgdC4rBQ/mqdefault.jpg",
+      "published": "2026-12-14T13:00:14+00:00"
+    },
     {
       "id": "UGuIPLgx71s",
       "title": "ER LÄSST SIE NICHT SPRECHEN! 😬 First Dates 💔",
@@ -54,13 +61,6 @@
       "url": "https://www.youtube.com/watch?v=aneIlJccI9U",
       "image": "https://i.ytimg.com/vi/aneIlJccI9U/mqdefault.jpg",
       "published": "2026-12-11T13:00:21+00:00"
-    },
-    {
-      "id": "UvDk_xJNQTY",
-      "title": "DAS ERSTE DATE & ER IST SCHWERHÖRIG! 😳 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=UvDk_xJNQTY",
-      "image": "https://i.ytimg.com/vi/UvDk_xJNQTY/mqdefault.jpg",
-      "published": "2026-12-10T13:00:37+00:00"
     }
   ]
 }

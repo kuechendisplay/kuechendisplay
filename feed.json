@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:51:57.006Z",
+  "updated": "2026-12-14T19:43:30.793Z",
   "days": {
     "2026-12-14": {
       "dish": {
@@ -61,13 +61,6 @@
       "url": "https://www.youtube.com/watch?v=X5meYcMDGdE",
       "image": "https://i.ytimg.com/vi/X5meYcMDGdE/mqdefault.jpg",
       "published": "2026-12-12T13:00:05+00:00"
-    },
-    {
-      "id": "aneIlJccI9U",
-      "title": "DAS IST DOCH EIN PRANK, ODER? 🤔 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=aneIlJccI9U",
-      "image": "https://i.ytimg.com/vi/aneIlJccI9U/mqdefault.jpg",
-      "published": "2026-12-11T13:00:21+00:00"
     }
   ]
 }

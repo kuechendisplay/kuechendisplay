@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:19:40.413Z",
+  "updated": "2026-12-15T14:00:44.007Z",
   "days": {
     "2026-12-15": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "V43A0XPi_jQ",
-    "title": "1 STUNDE „ABGEBROCHENE DATES!“ BEI FIRST DATES! 😳💔",
-    "url": "https://www.youtube.com/watch?v=V43A0XPi_jQ",
-    "image": "https://i.ytimg.com/vi/V43A0XPi_jQ/mqdefault.jpg",
-    "published": "2026-12-14T17:00:07+00:00"
+    "id": "rplyAJYgja8",
+    "title": "ICH WERDE DIR NICHT HELFEN! 😬 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=rplyAJYgja8",
+    "image": "https://i.ytimg.com/vi/rplyAJYgja8/mqdefault.jpg",
+    "published": "2026-12-15T13:00:21+00:00"
   },
   "videos": [
+    {
+      "id": "rplyAJYgja8",
+      "title": "ICH WERDE DIR NICHT HELFEN! 😬 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=rplyAJYgja8",
+      "image": "https://i.ytimg.com/vi/rplyAJYgja8/mqdefault.jpg",
+      "published": "2026-12-15T13:00:21+00:00"
+    },
     {
       "id": "V43A0XPi_jQ",
       "title": "1 STUNDE „ABGEBROCHENE DATES!“ BEI FIRST DATES! 😳💔",

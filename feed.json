@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:59:19.270Z",
+  "updated": "2026-12-15T08:19:40.413Z",
   "days": {
     "2026-12-15": {
       "dish": {
@@ -21,14 +21,14 @@
       },
       "bake": {
         "name": "Lebkuchen",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Lebkuchen",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/weiche-lebkuchen-so-werden-sie-besonders-saftig",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2022-12/weiche_lebkuchen_1.jpeg?h=4521fff0&itok=EPDKOV2Z"
       }
     }
   },
   "video": {
     "id": "V43A0XPi_jQ",
-    "title": "1 STUNDE „ICH BIN DANN MAL WEG!“ BEI FIRST DATES! 😳💔",
+    "title": "1 STUNDE „ABGEBROCHENE DATES!“ BEI FIRST DATES! 😳💔",
     "url": "https://www.youtube.com/watch?v=V43A0XPi_jQ",
     "image": "https://i.ytimg.com/vi/V43A0XPi_jQ/mqdefault.jpg",
     "published": "2026-12-14T17:00:07+00:00"
@@ -36,10 +36,31 @@
   "videos": [
     {
       "id": "V43A0XPi_jQ",
-      "title": "1 STUNDE „ICH BIN DANN MAL WEG!“ BEI FIRST DATES! 😳💔",
+      "title": "1 STUNDE „ABGEBROCHENE DATES!“ BEI FIRST DATES! 😳💔",
       "url": "https://www.youtube.com/watch?v=V43A0XPi_jQ",
       "image": "https://i.ytimg.com/vi/V43A0XPi_jQ/mqdefault.jpg",
       "published": "2026-12-14T17:00:07+00:00"
+    },
+    {
+      "id": "bVwdgdC4rBQ",
+      "title": "\"ICH FIND DICH HÜBSCH & ATTRAKTIV!\" 🤔 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=bVwdgdC4rBQ",
+      "image": "https://i.ytimg.com/vi/bVwdgdC4rBQ/mqdefault.jpg",
+      "published": "2026-12-14T13:00:14+00:00"
+    },
+    {
+      "id": "UGuIPLgx71s",
+      "title": "ER LÄSST SIE NICHT SPRECHEN! 😬 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=UGuIPLgx71s",
+      "image": "https://i.ytimg.com/vi/UGuIPLgx71s/mqdefault.jpg",
+      "published": "2026-12-13T13:00:31+00:00"
+    },
+    {
+      "id": "X5meYcMDGdE",
+      "title": "\"ICH HAB' SCHÖNE EIER!\" 😳 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=X5meYcMDGdE",
+      "image": "https://i.ytimg.com/vi/X5meYcMDGdE/mqdefault.jpg",
+      "published": "2026-12-12T13:00:05+00:00"
     }
   ]
 }

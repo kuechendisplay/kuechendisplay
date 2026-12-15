@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-15T17:44:43.491Z",
+  "updated": "2026-12-15T23:35:37.491Z",
   "days": {
-    "2026-12-15": {
-      "dish": {
-        "name": "Rotes Thai-Curry",
-        "url": "https://www.chefkoch.de/rezepte/554401153143426/Rotes-Thai-Curry-mit-Haehnchen.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/554401153143426/bilder/1599488/crop-960x540/rotes-thai-curry-mit-haehnchen.jpg"
-      },
-      "bake": {
-        "name": "Rüblitorte",
-        "url": "https://www.einfachbacken.de/rezepte/rueblikuchen-mit-haselnuessen-so-wird-er-besonders-saftig",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2022-01/rueblikuchen_mit_haselnuessen_2.jpeg?h=4521fff0&itok=axy5dwC_"
-      }
-    },
     "2026-12-16": {
       "dish": {
         "name": "Chili con Carne",
@@ -23,6 +11,18 @@
         "name": "Lebkuchen",
         "url": "https://www.einfachbacken.de/rezepte/weiche-lebkuchen-so-werden-sie-besonders-saftig",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2022-12/weiche_lebkuchen_1.jpeg?h=4521fff0&itok=EPDKOV2Z"
+      }
+    },
+    "2026-12-17": {
+      "dish": {
+        "name": "Quiche Lorraine",
+        "url": "https://www.chefkoch.de/rezepte/2524041395748056/Quiche-Lorraine-der-Klassiker.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/2524041395748056/bilder/1619475/crop-960x540/quiche-lorraine-der-klassiker.jpg"
+      },
+      "bake": {
+        "name": "Bananenbrot",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Bananenbrot",
+        "image": null
       }
     }
   },

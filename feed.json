@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:03:33.800Z",
+  "updated": "2026-12-16T19:00:09.826Z",
   "days": {
     "2026-12-16": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "pnUQEXZsrsg",
-    "title": "HORROR DATE! SIE WILL GEHEN! 😳 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=pnUQEXZsrsg",
-    "image": "https://i.ytimg.com/vi/pnUQEXZsrsg/mqdefault.jpg",
-    "published": "2026-12-16T13:00:09+00:00"
+    "id": "OCmWAe3WSNo",
+    "title": "1 STUNDE SCHOCKIERENDE GESTÄNDNISSE BEI FIRST DATES! 💔",
+    "url": "https://www.youtube.com/watch?v=OCmWAe3WSNo",
+    "image": "https://i.ytimg.com/vi/OCmWAe3WSNo/mqdefault.jpg",
+    "published": "2026-12-16T17:00:38+00:00"
   },
   "videos": [
+    {
+      "id": "OCmWAe3WSNo",
+      "title": "1 STUNDE SCHOCKIERENDE GESTÄNDNISSE BEI FIRST DATES! 💔",
+      "url": "https://www.youtube.com/watch?v=OCmWAe3WSNo",
+      "image": "https://i.ytimg.com/vi/OCmWAe3WSNo/mqdefault.jpg",
+      "published": "2026-12-16T17:00:38+00:00"
+    },
     {
       "id": "pnUQEXZsrsg",
       "title": "HORROR DATE! SIE WILL GEHEN! 😳 First Dates 💔",
@@ -61,13 +68,6 @@
       "url": "https://www.youtube.com/watch?v=bVwdgdC4rBQ",
       "image": "https://i.ytimg.com/vi/bVwdgdC4rBQ/mqdefault.jpg",
       "published": "2026-12-14T13:00:14+00:00"
-    },
-    {
-      "id": "UGuIPLgx71s",
-      "title": "ER LÄSST SIE NICHT SPRECHEN! 😬 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=UGuIPLgx71s",
-      "image": "https://i.ytimg.com/vi/UGuIPLgx71s/mqdefault.jpg",
-      "published": "2026-12-13T13:00:31+00:00"
     }
   ]
 }

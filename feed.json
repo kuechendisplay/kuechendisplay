@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:59:56.363Z",
+  "updated": "2026-12-19T14:16:41.476Z",
   "days": {
     "2026-12-19": {
       "dish": {
@@ -27,19 +27,54 @@
     }
   },
   "video": {
-    "id": "iULWodozOk8",
-    "title": "1 STUNDE „FRAUEN, DIE KOMPLETT AUSRASTEN“ BEI FIRST DATES! 😱💔",
-    "url": "https://www.youtube.com/watch?v=iULWodozOk8",
-    "image": "https://i.ytimg.com/vi/iULWodozOk8/mqdefault.jpg",
-    "published": "2026-12-18T17:00:05+00:00"
+    "id": "ZAv7PRCLXRo",
+    "title": "\"ICH FIND DICH SCHÖN SO WIE DU BIST!\" 🥰 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=ZAv7PRCLXRo",
+    "image": "https://i.ytimg.com/vi/ZAv7PRCLXRo/mqdefault.jpg",
+    "published": "2026-12-19T13:00:09+00:00"
   },
   "videos": [
+    {
+      "id": "ZAv7PRCLXRo",
+      "title": "\"ICH FIND DICH SCHÖN SO WIE DU BIST!\" 🥰 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=ZAv7PRCLXRo",
+      "image": "https://i.ytimg.com/vi/ZAv7PRCLXRo/mqdefault.jpg",
+      "published": "2026-12-19T13:00:09+00:00"
+    },
     {
       "id": "iULWodozOk8",
       "title": "1 STUNDE „FRAUEN, DIE KOMPLETT AUSRASTEN“ BEI FIRST DATES! 😱💔",
       "url": "https://www.youtube.com/watch?v=iULWodozOk8",
       "image": "https://i.ytimg.com/vi/iULWodozOk8/mqdefault.jpg",
       "published": "2026-12-18T17:00:05+00:00"
+    },
+    {
+      "id": "iSlsJD-v8mo",
+      "title": "ER GIBT EIN KOMPLIMENT & SIE IGNORIERT IHN KOMPLETT! 😬 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=iSlsJD-v8mo",
+      "image": "https://i.ytimg.com/vi/iSlsJD-v8mo/mqdefault.jpg",
+      "published": "2026-12-18T13:00:26+00:00"
+    },
+    {
+      "id": "5_jEl57dKqw",
+      "title": "SIE HAT IHRE ELTERN ZUM DATE MITGEBRACHT! 😳 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=5_jEl57dKqw",
+      "image": "https://i.ytimg.com/vi/5_jEl57dKqw/mqdefault.jpg",
+      "published": "2026-12-17T13:00:03+00:00"
+    },
+    {
+      "id": "OCmWAe3WSNo",
+      "title": "1 STUNDE SCHOCKIERENDE GESTÄNDNISSE BEI FIRST DATES! 💔",
+      "url": "https://www.youtube.com/watch?v=OCmWAe3WSNo",
+      "image": "https://i.ytimg.com/vi/OCmWAe3WSNo/mqdefault.jpg",
+      "published": "2026-12-16T17:00:38+00:00"
+    },
+    {
+      "id": "pnUQEXZsrsg",
+      "title": "HORROR DATE! SIE WILL GEHEN! 😳 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=pnUQEXZsrsg",
+      "image": "https://i.ytimg.com/vi/pnUQEXZsrsg/mqdefault.jpg",
+      "published": "2026-12-16T13:00:09+00:00"
     }
   ]
 }

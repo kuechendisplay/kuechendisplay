@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-19T18:36:53.509Z",
+  "updated": "2026-12-19T23:08:22.897Z",
   "days": {
-    "2026-12-19": {
-      "dish": {
-        "name": "Kaiserschmarrn",
-        "url": "https://www.chefkoch.de/rezepte/58361021449431/Kaiserschmarrn.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/58361021449431/bilder/1628088/crop-960x540/kaiserschmarrn.jpg"
-      },
-      "bake": {
-        "name": "Nusszopf",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Nusszopf",
-        "image": null
-      }
-    },
     "2026-12-20": {
       "dish": {
         "name": "Tomatensuppe",
@@ -23,6 +11,18 @@
         "name": "Windbeutel",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Windbeutel",
         "image": null
+      }
+    },
+    "2026-12-21": {
+      "dish": {
+        "name": "Linsensuppe",
+        "url": "https://www.chefkoch.de/rezepte/460321139154334/Klassischer-Linseneintopf.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/460321139154334/bilder/1344016/crop-960x540/klassischer-linseneintopf.jpg"
+      },
+      "bake": {
+        "name": "Franzbrötchen",
+        "url": "https://www.einfachbacken.de/rezepte/franzbroetchen-einfach-selbermachen",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-12/franzbroetchen_65091.jpg?h=4521fff0&itok=ZPeU5TVa"
       }
     }
   },

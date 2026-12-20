@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:30:40.036Z",
+  "updated": "2026-12-20T18:32:06.792Z",
   "days": {
     "2026-12-20": {
       "dish": {
@@ -27,13 +27,27 @@
     }
   },
   "video": {
-    "id": "ZAv7PRCLXRo",
-    "title": "\"ICH FIND DICH SCHÖN SO WIE DU BIST!\" 🥰 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=ZAv7PRCLXRo",
-    "image": "https://i.ytimg.com/vi/ZAv7PRCLXRo/mqdefault.jpg",
-    "published": "2026-12-19T13:00:09+00:00"
+    "id": "4rLIitUhUW4",
+    "title": "1 STUNDE „DIE HEFTIGSTEN KÖRBE“ BEI FIRST DATES! 😬💔",
+    "url": "https://www.youtube.com/watch?v=4rLIitUhUW4",
+    "image": "https://i.ytimg.com/vi/4rLIitUhUW4/mqdefault.jpg",
+    "published": "2026-12-20T17:00:04+00:00"
   },
   "videos": [
+    {
+      "id": "4rLIitUhUW4",
+      "title": "1 STUNDE „DIE HEFTIGSTEN KÖRBE“ BEI FIRST DATES! 😬💔",
+      "url": "https://www.youtube.com/watch?v=4rLIitUhUW4",
+      "image": "https://i.ytimg.com/vi/4rLIitUhUW4/mqdefault.jpg",
+      "published": "2026-12-20T17:00:04+00:00"
+    },
+    {
+      "id": "CU6P7YN0Z5E",
+      "title": "ER VERSCHLUCKT SEINE STIMME VOR AUFREGUNG! 😳 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=CU6P7YN0Z5E",
+      "image": "https://i.ytimg.com/vi/CU6P7YN0Z5E/mqdefault.jpg",
+      "published": "2026-12-20T13:00:24+00:00"
+    },
     {
       "id": "ZAv7PRCLXRo",
       "title": "\"ICH FIND DICH SCHÖN SO WIE DU BIST!\" 🥰 First Dates 💔",
@@ -61,13 +75,6 @@
       "url": "https://www.youtube.com/watch?v=5_jEl57dKqw",
       "image": "https://i.ytimg.com/vi/5_jEl57dKqw/mqdefault.jpg",
       "published": "2026-12-17T13:00:03+00:00"
-    },
-    {
-      "id": "OCmWAe3WSNo",
-      "title": "1 STUNDE SCHOCKIERENDE GESTÄNDNISSE BEI FIRST DATES! 💔",
-      "url": "https://www.youtube.com/watch?v=OCmWAe3WSNo",
-      "image": "https://i.ytimg.com/vi/OCmWAe3WSNo/mqdefault.jpg",
-      "published": "2026-12-16T17:00:38+00:00"
     }
   ]
 }

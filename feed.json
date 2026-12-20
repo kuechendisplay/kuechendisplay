@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-19T23:08:22.897Z",
+  "updated": "2026-12-20T12:30:40.036Z",
   "days": {
     "2026-12-20": {
       "dish": {
         "name": "Tomatensuppe",
-        "url": "https://www.chefkoch.de/rs/s0/Tomatensuppe/Rezepte.html",
-        "image": null
+        "url": "https://www.chefkoch.de/rezepte/1373751242290581/Frische-Tomatensuppe.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/1373751242290581/bilder/1499747/crop-960x540/frische-tomatensuppe.jpg"
       },
       "bake": {
         "name": "Windbeutel",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Windbeutel",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/windbeutel-grundrezept-mit-sahnefuellung",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2019-07/klassische_windbeutel_22420.jpg?h=4521fff0&itok=k4xIpmt5"
       }
     },
     "2026-12-21": {

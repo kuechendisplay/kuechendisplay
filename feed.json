@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:50:19.113Z",
+  "updated": "2026-12-21T15:38:57.287Z",
   "days": {
     "2026-12-21": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "4rLIitUhUW4",
-    "title": "1 STUNDE „DIE HEFTIGSTEN KÖRBE“ BEI FIRST DATES! 😬💔",
-    "url": "https://www.youtube.com/watch?v=4rLIitUhUW4",
-    "image": "https://i.ytimg.com/vi/4rLIitUhUW4/mqdefault.jpg",
-    "published": "2026-12-20T17:00:04+00:00"
+    "id": "0CgyzMDkD_o",
+    "title": "KLARE ANSAGE: RECHNUNG WIRD GETEILT! 😬 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=0CgyzMDkD_o",
+    "image": "https://i.ytimg.com/vi/0CgyzMDkD_o/mqdefault.jpg",
+    "published": "2026-12-21T13:00:29+00:00"
   },
   "videos": [
+    {
+      "id": "0CgyzMDkD_o",
+      "title": "KLARE ANSAGE: RECHNUNG WIRD GETEILT! 😬 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=0CgyzMDkD_o",
+      "image": "https://i.ytimg.com/vi/0CgyzMDkD_o/mqdefault.jpg",
+      "published": "2026-12-21T13:00:29+00:00"
+    },
     {
       "id": "4rLIitUhUW4",
       "title": "1 STUNDE „DIE HEFTIGSTEN KÖRBE“ BEI FIRST DATES! 😬💔",

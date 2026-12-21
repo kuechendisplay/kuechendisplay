@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:39:05.889Z",
+  "updated": "2026-12-21T05:50:19.113Z",
   "days": {
     "2026-12-21": {
       "dish": {
@@ -16,13 +16,13 @@
     "2026-12-22": {
       "dish": {
         "name": "Gnocchi in Salbeibutter",
-        "url": "https://www.chefkoch.de/rs/s0/Gnocchi%20in%20Salbeibutter/Rezepte.html",
-        "image": null
+        "url": "https://www.chefkoch.de/rezepte/480001141992738/Gnocchi-mit-Salbeibutter.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/480001141992738/bilder/1438474/crop-960x540/gnocchi-mit-salbeibutter.jpg"
       },
       "bake": {
         "name": "Bananenbrot",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Bananenbrot",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/bananenbrot",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-04/bananenbrot.jpg?h=7d326bee&itok=JpNJq-KZ"
       }
     }
   },

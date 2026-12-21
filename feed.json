@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-21T15:38:57.287Z",
+  "updated": "2026-12-21T23:04:46.081Z",
   "days": {
-    "2026-12-21": {
-      "dish": {
-        "name": "Linsensuppe",
-        "url": "https://www.chefkoch.de/rezepte/460321139154334/Klassischer-Linseneintopf.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/460321139154334/bilder/1344016/crop-960x540/klassischer-linseneintopf.jpg"
-      },
-      "bake": {
-        "name": "Franzbrötchen",
-        "url": "https://www.einfachbacken.de/rezepte/franzbroetchen-einfach-selbermachen",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-12/franzbroetchen_65091.jpg?h=4521fff0&itok=ZPeU5TVa"
-      }
-    },
     "2026-12-22": {
       "dish": {
         "name": "Gnocchi in Salbeibutter",
@@ -24,16 +12,35 @@
         "url": "https://www.einfachbacken.de/rezepte/bananenbrot",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-04/bananenbrot.jpg?h=7d326bee&itok=JpNJq-KZ"
       }
+    },
+    "2026-12-23": {
+      "dish": {
+        "name": "Rinderrouladen",
+        "url": "https://www.chefkoch.de/rs/s0/Rinderrouladen/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Apfelkuchen",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Apfelkuchen",
+        "image": null
+      }
     }
   },
   "video": {
-    "id": "0CgyzMDkD_o",
-    "title": "KLARE ANSAGE: RECHNUNG WIRD GETEILT! 😬 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=0CgyzMDkD_o",
-    "image": "https://i.ytimg.com/vi/0CgyzMDkD_o/mqdefault.jpg",
-    "published": "2026-12-21T13:00:29+00:00"
+    "id": "tQxinMvWzfc",
+    "title": "1 STUNDE „DIE SCHÖNSTEN DATES“ BEI FIRST DATES! 😍❤️",
+    "url": "https://www.youtube.com/watch?v=tQxinMvWzfc",
+    "image": "https://i.ytimg.com/vi/tQxinMvWzfc/mqdefault.jpg",
+    "published": "2026-12-21T17:00:20+00:00"
   },
   "videos": [
+    {
+      "id": "tQxinMvWzfc",
+      "title": "1 STUNDE „DIE SCHÖNSTEN DATES“ BEI FIRST DATES! 😍❤️",
+      "url": "https://www.youtube.com/watch?v=tQxinMvWzfc",
+      "image": "https://i.ytimg.com/vi/tQxinMvWzfc/mqdefault.jpg",
+      "published": "2026-12-21T17:00:20+00:00"
+    },
     {
       "id": "0CgyzMDkD_o",
       "title": "KLARE ANSAGE: RECHNUNG WIRD GETEILT! 😬 First Dates 💔",
@@ -75,13 +82,6 @@
       "url": "https://www.youtube.com/watch?v=iSlsJD-v8mo",
       "image": "https://i.ytimg.com/vi/iSlsJD-v8mo/mqdefault.jpg",
       "published": "2026-12-18T13:00:26+00:00"
-    },
-    {
-      "id": "5_jEl57dKqw",
-      "title": "SIE HAT IHRE ELTERN ZUM DATE MITGEBRACHT! 😳 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=5_jEl57dKqw",
-      "image": "https://i.ytimg.com/vi/5_jEl57dKqw/mqdefault.jpg",
-      "published": "2026-12-17T13:00:03+00:00"
     }
   ]
 }

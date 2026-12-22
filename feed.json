@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:04:46.081Z",
+  "updated": "2026-12-22T06:49:14.093Z",
   "days": {
     "2026-12-22": {
       "dish": {
@@ -21,8 +21,8 @@
       },
       "bake": {
         "name": "Apfelkuchen",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Apfelkuchen",
-        "image": null
+        "url": "https://www.einfachbacken.de/rezepte/apfelkuchen-mit-streusel-nach-omas-rezept",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-08/apfelkuchen-png-converted.jpg?h=7d326bee&itok=q-XNPLyW"
       }
     }
   },
@@ -40,48 +40,6 @@
       "url": "https://www.youtube.com/watch?v=tQxinMvWzfc",
       "image": "https://i.ytimg.com/vi/tQxinMvWzfc/mqdefault.jpg",
       "published": "2026-12-21T17:00:20+00:00"
-    },
-    {
-      "id": "0CgyzMDkD_o",
-      "title": "KLARE ANSAGE: RECHNUNG WIRD GETEILT! 😬 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=0CgyzMDkD_o",
-      "image": "https://i.ytimg.com/vi/0CgyzMDkD_o/mqdefault.jpg",
-      "published": "2026-12-21T13:00:29+00:00"
-    },
-    {
-      "id": "4rLIitUhUW4",
-      "title": "1 STUNDE „DIE HEFTIGSTEN KÖRBE“ BEI FIRST DATES! 😬💔",
-      "url": "https://www.youtube.com/watch?v=4rLIitUhUW4",
-      "image": "https://i.ytimg.com/vi/4rLIitUhUW4/mqdefault.jpg",
-      "published": "2026-12-20T17:00:04+00:00"
-    },
-    {
-      "id": "CU6P7YN0Z5E",
-      "title": "ER VERSCHLUCKT SEINE STIMME VOR AUFREGUNG! 😳 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=CU6P7YN0Z5E",
-      "image": "https://i.ytimg.com/vi/CU6P7YN0Z5E/mqdefault.jpg",
-      "published": "2026-12-20T13:00:24+00:00"
-    },
-    {
-      "id": "ZAv7PRCLXRo",
-      "title": "\"ICH FIND DICH SCHÖN SO WIE DU BIST!\" 🥰 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=ZAv7PRCLXRo",
-      "image": "https://i.ytimg.com/vi/ZAv7PRCLXRo/mqdefault.jpg",
-      "published": "2026-12-19T13:00:09+00:00"
-    },
-    {
-      "id": "iULWodozOk8",
-      "title": "1 STUNDE „FRAUEN, DIE KOMPLETT AUSRASTEN“ BEI FIRST DATES! 😱💔",
-      "url": "https://www.youtube.com/watch?v=iULWodozOk8",
-      "image": "https://i.ytimg.com/vi/iULWodozOk8/mqdefault.jpg",
-      "published": "2026-12-18T17:00:05+00:00"
-    },
-    {
-      "id": "iSlsJD-v8mo",
-      "title": "ER GIBT EIN KOMPLIMENT & SIE IGNORIERT IHN KOMPLETT! 😬 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=iSlsJD-v8mo",
-      "image": "https://i.ytimg.com/vi/iSlsJD-v8mo/mqdefault.jpg",
-      "published": "2026-12-18T13:00:26+00:00"
     }
   ]
 }

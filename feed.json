@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-22T21:31:24.703Z",
+  "updated": "2026-12-23T02:30:25.366Z",
   "days": {
-    "2026-12-22": {
-      "dish": {
-        "name": "Gnocchi in Salbeibutter",
-        "url": "https://www.chefkoch.de/rezepte/480001141992738/Gnocchi-mit-Salbeibutter.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/480001141992738/bilder/1438474/crop-960x540/gnocchi-mit-salbeibutter.jpg"
-      },
-      "bake": {
-        "name": "Bananenbrot",
-        "url": "https://www.einfachbacken.de/rezepte/bananenbrot",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2021-04/bananenbrot.jpg?h=7d326bee&itok=JpNJq-KZ"
-      }
-    },
     "2026-12-23": {
       "dish": {
         "name": "Rinderrouladen",
@@ -23,6 +11,18 @@
         "name": "Apfelkuchen",
         "url": "https://www.einfachbacken.de/rezepte/apfelkuchen-mit-streusel-nach-omas-rezept",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-08/apfelkuchen-png-converted.jpg?h=7d326bee&itok=q-XNPLyW"
+      }
+    },
+    "2026-12-24": {
+      "dish": {
+        "name": "Linsensuppe",
+        "url": "https://www.chefkoch.de/rs/s0/Linsensuppe/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Quarkbällchen",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Quarkb%C3%A4llchen",
+        "image": null
       }
     }
   },

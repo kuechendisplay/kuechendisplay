@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:30:25.366Z",
+  "updated": "2026-12-23T19:04:43.201Z",
   "days": {
     "2026-12-23": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "LVcgTxJz4H4",
-    "title": "Freundin, Kontostand, Agentur, Privatleben! (privates Q&A) 😬",
-    "url": "https://www.youtube.com/watch?v=LVcgTxJz4H4",
-    "image": "https://i.ytimg.com/vi/LVcgTxJz4H4/mqdefault.jpg",
-    "published": "2026-12-22T17:21:25+00:00"
+    "id": "UC2q4UTMT9A",
+    "title": "ER SCHWEIGT DIE ERSTEN MINUTEN EINFACH NUR! 😬 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=UC2q4UTMT9A",
+    "image": "https://i.ytimg.com/vi/UC2q4UTMT9A/mqdefault.jpg",
+    "published": "2026-12-23T13:00:13+00:00"
   },
   "videos": [
+    {
+      "id": "UC2q4UTMT9A",
+      "title": "ER SCHWEIGT DIE ERSTEN MINUTEN EINFACH NUR! 😬 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=UC2q4UTMT9A",
+      "image": "https://i.ytimg.com/vi/UC2q4UTMT9A/mqdefault.jpg",
+      "published": "2026-12-23T13:00:13+00:00"
+    },
     {
       "id": "LVcgTxJz4H4",
       "title": "Freundin, Kontostand, Agentur, Privatleben! (privates Q&A) 😬",
@@ -89,13 +96,6 @@
       "url": "https://www.youtube.com/watch?v=iULWodozOk8",
       "image": "https://i.ytimg.com/vi/iULWodozOk8/mqdefault.jpg",
       "published": "2026-12-18T17:00:05+00:00"
-    },
-    {
-      "id": "iSlsJD-v8mo",
-      "title": "ER GIBT EIN KOMPLIMENT & SIE IGNORIERT IHN KOMPLETT! 😬 First Dates 💔",
-      "url": "https://www.youtube.com/watch?v=iSlsJD-v8mo",
-      "image": "https://i.ytimg.com/vi/iSlsJD-v8mo/mqdefault.jpg",
-      "published": "2026-12-18T13:00:26+00:00"
     }
   ]
 }

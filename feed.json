@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-23T19:04:43.201Z",
+  "updated": "2026-12-24T00:28:14.254Z",
   "days": {
-    "2026-12-23": {
-      "dish": {
-        "name": "Rinderrouladen",
-        "url": "https://www.chefkoch.de/rezepte/2133281343053838/Rinderrouladen-klassisch.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/2133281343053838/bilder/1618985/crop-960x540/rinderrouladen-klassisch.jpg"
-      },
-      "bake": {
-        "name": "Apfelkuchen",
-        "url": "https://www.einfachbacken.de/rezepte/apfelkuchen-mit-streusel-nach-omas-rezept",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-08/apfelkuchen-png-converted.jpg?h=7d326bee&itok=q-XNPLyW"
-      }
-    },
     "2026-12-24": {
       "dish": {
         "name": "Linsensuppe",
@@ -22,6 +10,18 @@
       "bake": {
         "name": "Quarkbällchen",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Quarkb%C3%A4llchen",
+        "image": null
+      }
+    },
+    "2026-12-25": {
+      "dish": {
+        "name": "Frikadellen",
+        "url": "https://www.chefkoch.de/rezepte/4237451688563672/Buletten-mit-Blumenkohl-und-Currysosse.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/4237451688563672/bilder/1515806/crop-960x540/buletten-mit-blumenkohl-und-currysosse.jpg"
+      },
+      "bake": {
+        "name": "Eierlikörkuchen",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Eierlik%C3%B6rkuchen",
         "image": null
       }
     }

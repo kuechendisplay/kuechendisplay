@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-24T17:18:59.681Z",
+  "updated": "2026-12-24T23:02:06.553Z",
   "days": {
-    "2026-12-24": {
-      "dish": {
-        "name": "Linsensuppe",
-        "url": "https://www.chefkoch.de/rs/s0/Linsensuppe/Rezepte.html",
-        "image": null
-      },
-      "bake": {
-        "name": "Quarkbällchen",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Quarkb%C3%A4llchen",
-        "image": null
-      }
-    },
     "2026-12-25": {
       "dish": {
         "name": "Frikadellen",
@@ -22,6 +10,18 @@
       "bake": {
         "name": "Eierlikörkuchen",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Eierlik%C3%B6rkuchen",
+        "image": null
+      }
+    },
+    "2026-12-26": {
+      "dish": {
+        "name": "Ofengemüse mit Feta",
+        "url": "https://www.chefkoch.de/rs/s0/Ofengem%C3%BCse%20mit%20Feta/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Nusszopf",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Nusszopf",
         "image": null
       }
     }

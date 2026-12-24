@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:28:14.254Z",
+  "updated": "2026-12-24T17:18:59.681Z",
   "days": {
     "2026-12-24": {
       "dish": {
@@ -27,13 +27,20 @@
     }
   },
   "video": {
-    "id": "UC2q4UTMT9A",
-    "title": "ER SCHWEIGT DIE ERSTEN MINUTEN EINFACH NUR! 😬 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=UC2q4UTMT9A",
-    "image": "https://i.ytimg.com/vi/UC2q4UTMT9A/mqdefault.jpg",
-    "published": "2026-12-23T13:00:13+00:00"
+    "id": "3AfxEMVD8LU",
+    "title": "ER ÜBT DRUCK AUS BEI DER BEZAHL - SITUATION! 😳 First Dates 💔",
+    "url": "https://www.youtube.com/watch?v=3AfxEMVD8LU",
+    "image": "https://i.ytimg.com/vi/3AfxEMVD8LU/mqdefault.jpg",
+    "published": "2026-12-24T13:00:29+00:00"
   },
   "videos": [
+    {
+      "id": "3AfxEMVD8LU",
+      "title": "ER ÜBT DRUCK AUS BEI DER BEZAHL - SITUATION! 😳 First Dates 💔",
+      "url": "https://www.youtube.com/watch?v=3AfxEMVD8LU",
+      "image": "https://i.ytimg.com/vi/3AfxEMVD8LU/mqdefault.jpg",
+      "published": "2026-12-24T13:00:29+00:00"
+    },
     {
       "id": "UC2q4UTMT9A",
       "title": "ER SCHWEIGT DIE ERSTEN MINUTEN EINFACH NUR! 😬 First Dates 💔",

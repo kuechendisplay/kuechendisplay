@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-25T15:47:27.237Z",
+  "updated": "2026-12-26T02:23:19.205Z",
   "days": {
-    "2026-12-25": {
-      "dish": {
-        "name": "Frikadellen",
-        "url": "https://www.chefkoch.de/rezepte/4237451688563672/Buletten-mit-Blumenkohl-und-Currysosse.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/4237451688563672/bilder/1515806/crop-960x540/buletten-mit-blumenkohl-und-currysosse.jpg"
-      },
-      "bake": {
-        "name": "Eierlikörkuchen",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Eierlik%C3%B6rkuchen",
-        "image": null
-      }
-    },
     "2026-12-26": {
       "dish": {
         "name": "Ofengemüse mit Feta",
@@ -22,6 +10,18 @@
       "bake": {
         "name": "Nusszopf",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Nusszopf",
+        "image": null
+      }
+    },
+    "2026-12-27": {
+      "dish": {
+        "name": "Bibimbap",
+        "url": "https://www.chefkoch.de/rezepte/3858621587480516/Bibimbap-nach-Art-des-Hauses.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/3858621587480516/bilder/1506747/crop-960x540/bibimbap-nach-art-des-hauses.jpg"
+      },
+      "bake": {
+        "name": "Lebkuchen",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Lebkuchen",
         "image": null
       }
     }

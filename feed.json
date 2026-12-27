@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-26T02:23:19.205Z",
+  "updated": "2026-12-27T01:38:18.917Z",
   "days": {
-    "2026-12-26": {
-      "dish": {
-        "name": "Ofengemüse mit Feta",
-        "url": "https://www.chefkoch.de/rs/s0/Ofengem%C3%BCse%20mit%20Feta/Rezepte.html",
-        "image": null
-      },
-      "bake": {
-        "name": "Nusszopf",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Nusszopf",
-        "image": null
-      }
-    },
     "2026-12-27": {
       "dish": {
         "name": "Bibimbap",
@@ -22,6 +10,18 @@
       "bake": {
         "name": "Lebkuchen",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Lebkuchen",
+        "image": null
+      }
+    },
+    "2026-12-28": {
+      "dish": {
+        "name": "Wiener Schnitzel",
+        "url": "https://www.chefkoch.de/rs/s0/Wiener%20Schnitzel/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Zitronenkuchen",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Zitronenkuchen",
         "image": null
       }
     }

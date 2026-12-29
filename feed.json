@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-28T19:10:30.757Z",
+  "updated": "2026-12-29T03:01:26.997Z",
   "days": {
-    "2026-12-28": {
-      "dish": {
-        "name": "Wiener Schnitzel",
-        "url": "https://www.chefkoch.de/rezepte/1118331218029103/Wiener-Wuerstchen.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/1118331218029103/bilder/655260/crop-960x540/wiener-wuerstchen.jpg"
-      },
-      "bake": {
-        "name": "Zitronenkuchen",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Zitronenkuchen",
-        "image": null
-      }
-    },
     "2026-12-29": {
       "dish": {
         "name": "Ofenkartoffel mit Kräuterquark",
@@ -23,6 +11,18 @@
         "name": "Käsekuchen",
         "url": "https://www.einfachbacken.de/rezepte/kaesekuchen-so-cremig-und-lecker",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2020-03/klassischer_kasekuchen_2.jpg?h=4521fff0&itok=cTKsBGuR"
+      }
+    },
+    "2026-12-30": {
+      "dish": {
+        "name": "Dampfnudeln",
+        "url": "https://www.chefkoch.de/rezepte/669181168937885/Suesse-Dampfnudeln.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/669181168937885/bilder/1377967/crop-960x540/suesse-dampfnudeln.jpg"
+      },
+      "bake": {
+        "name": "Apfelstrudel",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Apfelstrudel",
+        "image": null
       }
     }
   },

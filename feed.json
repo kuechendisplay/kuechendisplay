@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-30T02:45:25.547Z",
+  "updated": "2026-12-31T01:06:13.937Z",
   "days": {
-    "2026-12-30": {
-      "dish": {
-        "name": "Dampfnudeln",
-        "url": "https://www.chefkoch.de/rezepte/669181168937885/Suesse-Dampfnudeln.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/669181168937885/bilder/1377967/crop-960x540/suesse-dampfnudeln.jpg"
-      },
-      "bake": {
-        "name": "Apfelstrudel",
-        "url": "https://www.einfachbacken.de/rezepte/apfelstrudel-wiener-art-einfach-nach-omas-rezept",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2019-03/apfelstrudel_4495.jpg?h=4521fff0&itok=ZSifX6-F"
-      }
-    },
     "2026-12-31": {
       "dish": {
         "name": "Shakshuka",
@@ -23,6 +11,18 @@
         "name": "Schwarzwälder Kirschtorte",
         "url": "https://www.einfachbacken.de/rezepte/schwarzwaelder-kirschtorte-das-klassische-rezept",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2019-01/schwarzwaelder-kirsch-torte.jpg?h=e0ec072e&itok=rppGjbjT"
+      }
+    },
+    "2027-01-01": {
+      "dish": {
+        "name": "Dal",
+        "url": "https://www.chefkoch.de/rs/s0/Dal/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Apfelstrudel",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Apfelstrudel",
+        "image": null
       }
     }
   },

@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-31T01:06:13.937Z",
+  "updated": "2026-12-31T23:41:19.482Z",
   "days": {
-    "2026-12-31": {
-      "dish": {
-        "name": "Shakshuka",
-        "url": "https://www.chefkoch.de/rezepte/1109971217065453/Shakshuka.html",
-        "image": "https://img.chefkoch-cdn.de/rezepte/1109971217065453/bilder/1622430/crop-960x540/shakshuka.jpg"
-      },
-      "bake": {
-        "name": "Schwarzwälder Kirschtorte",
-        "url": "https://www.einfachbacken.de/rezepte/schwarzwaelder-kirschtorte-das-klassische-rezept",
-        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2019-01/schwarzwaelder-kirsch-torte.jpg?h=e0ec072e&itok=rppGjbjT"
-      }
-    },
     "2027-01-01": {
       "dish": {
         "name": "Dal",
@@ -23,6 +11,18 @@
         "name": "Apfelstrudel",
         "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Apfelstrudel",
         "image": null
+      }
+    },
+    "2027-01-02": {
+      "dish": {
+        "name": "Teriyaki-Lachs",
+        "url": "https://www.chefkoch.de/rezepte/1272931232618214/Lachs-Teriyaki-auf-Porreegemuese.html",
+        "image": "https://img.chefkoch-cdn.de/rezepte/1272931232618214/bilder/1523734/crop-960x540/lachs-teriyaki-auf-porreegemuese.jpg"
+      },
+      "bake": {
+        "name": "Franzbrötchen",
+        "url": "https://www.einfachbacken.de/rezepte/franzbroetchen-einfach-selbermachen",
+        "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-12/franzbroetchen_65091.jpg?h=4521fff0&itok=ZPeU5TVa"
       }
     }
   },

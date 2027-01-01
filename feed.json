@@ -1,18 +1,6 @@
 {
-  "updated": "2027-01-01T16:46:14.574Z",
+  "updated": "2027-01-01T23:48:14.686Z",
   "days": {
-    "2027-01-01": {
-      "dish": {
-        "name": "Dal",
-        "url": "https://www.chefkoch.de/rs/s0/Dal/Rezepte.html",
-        "image": null
-      },
-      "bake": {
-        "name": "Apfelstrudel",
-        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Apfelstrudel",
-        "image": null
-      }
-    },
     "2027-01-02": {
       "dish": {
         "name": "Teriyaki-Lachs",
@@ -24,16 +12,35 @@
         "url": "https://www.einfachbacken.de/rezepte/franzbroetchen-einfach-selbermachen",
         "image": "https://www.einfachbacken.de/sites/einfachbacken.de/files/styles/16_9/public/2018-12/franzbroetchen_65091.jpg?h=4521fff0&itok=ZPeU5TVa"
       }
+    },
+    "2027-01-03": {
+      "dish": {
+        "name": "Burrito Bowl",
+        "url": "https://www.chefkoch.de/rs/s0/Burrito%20Bowl/Rezepte.html",
+        "image": null
+      },
+      "bake": {
+        "name": "Mohnkuchen",
+        "url": "https://duckduckgo.com/?q=%5Csite%3Aeinfachbacken.de%20Mohnkuchen",
+        "image": null
+      }
     }
   },
   "video": {
-    "id": "OsDFVRznWx4",
-    "title": "MIT 53 JAHREN NOCH IN EINER WG WOHNEN GEHT GAR NICHT! 😳 First Dates 💔",
-    "url": "https://www.youtube.com/watch?v=OsDFVRznWx4",
-    "image": "https://i.ytimg.com/vi/OsDFVRznWx4/mqdefault.jpg",
-    "published": "2027-01-01T13:00:30+00:00"
+    "id": "aWYya5bS0t4",
+    "title": "1 STUNDE „DIE EKLIGSTEN DATES“ BEI FIRST DATES! 🤢💔",
+    "url": "https://www.youtube.com/watch?v=aWYya5bS0t4",
+    "image": "https://i.ytimg.com/vi/aWYya5bS0t4/mqdefault.jpg",
+    "published": "2027-01-01T17:00:09+00:00"
   },
   "videos": [
+    {
+      "id": "aWYya5bS0t4",
+      "title": "1 STUNDE „DIE EKLIGSTEN DATES“ BEI FIRST DATES! 🤢💔",
+      "url": "https://www.youtube.com/watch?v=aWYya5bS0t4",
+      "image": "https://i.ytimg.com/vi/aWYya5bS0t4/mqdefault.jpg",
+      "published": "2027-01-01T17:00:09+00:00"
+    },
     {
       "id": "OsDFVRznWx4",
       "title": "MIT 53 JAHREN NOCH IN EINER WG WOHNEN GEHT GAR NICHT! 😳 First Dates 💔",
